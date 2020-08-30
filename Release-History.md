@@ -4,11 +4,11 @@ Release History
 WinMerge 2.16
 -------------
 
- * WinMerge 2.16.8 (2020-08-28)
- * WinMerge 2.16.6 (2020-02-23)
- * WinMerge 2.16.4 (2019-07-28)
- * WinMerge 2.16.2 (2019-04-04)
- * WinMerge 2.16.0 (2018-11-23)
+ * [WinMerge 2.16.8 (2020-08-28)](https://github.com/WinMerge/winmerge/releases/tag/2.16.8)
+ * [WinMerge 2.16.6 (2020-02-23)](https://github.com/WinMerge/winmerge/releases/tag/2.16.6)
+ * [WinMerge 2.16.4 (2019-07-28)](https://github.com/WinMerge/winmerge/releases/tag/2.16.4)
+ * [WinMerge 2.16.2 (2019-04-04)](https://github.com/WinMerge/winmerge/releases/tag/2.16.2)
+ * [WinMerge 2.16.0 (2018-11-23)](https://github.com/WinMerge/winmerge/releases/tag/2.16.0)
 
 WinMerge 2.14
 -------------
