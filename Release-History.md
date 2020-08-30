@@ -70,7 +70,7 @@ WinMerge 2.0
 -------------
 
  * [WinMerge 2.0.2 (2003-12-10)](https://sourceforge.net/projects/winmerge/files/stable/2.0.2/)
- * [WinMerge 2.0.0 (2003-08-04)](https://sourceforge.net/projects/winmerge/files/stable/2.0.0/)
+ * [WinMerge 2.0.0 (2003-08-04)](https://sourceforge.net/projects/winmerge/files/stable/2.0/)
 
 WinMerge 1.7
 -------------
