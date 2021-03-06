@@ -5,3 +5,4 @@ In this wiki we will collect informations about the development of WinMerge.
 == Pages ==
 
 * [[ReleaseHistory|Release History]]
+* [[External plugin links|External plugin links]]
