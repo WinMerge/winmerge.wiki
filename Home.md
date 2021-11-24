@@ -1,14 +1,3 @@
-### WinMerge v2.16.16 (Stable Version)
-
-<a href="https://linkify.me/TF3FN7E"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/TF3FN7E">WinMerge for Windows</a>
-
-<a href="https://github.com/WinMerge/winmerge/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/WinMerge/winmerge/releases">WinMerge for Mac</a>
-
-<a href="https://github.com/WinMerge/winmerge/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/WinMerge/winmerge/releases">WinMerge for Linux</a>
-
-
-
-
 [WinMerge](https://winmerge.org/) is an open source differencing and merging tool
 for Windows. WinMerge can compare files and folders, presenting differences
 in a visual format that is easy to understand and manipulate.
