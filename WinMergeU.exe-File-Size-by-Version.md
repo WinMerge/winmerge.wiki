@@ -1,5 +1,5 @@
 
-(![image](https://github.com/WinMerge/winmerge/assets/98126/beef7dc0-41c3-4f59-9efa-2b9da2754880)
+![image](https://github.com/WinMerge/winmerge/assets/98126/beef7dc0-41c3-4f59-9efa-2b9da2754880)
 
 
 
