@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 |Support for rendering colored emojis using DirectWrite (Options Dialog → Editor Category → Rendering Mode)|  | ✔(Win8.1+) |  | ✔(Win10+) |
 |Ability to compare PDF and SVG files as images| | ✔(Win10+) | | ✔(Win10+) |
-|Display additional properties (like image size) in folder comparison (Display Columns Dialog)| | ✔(Win7+) | | ✔(Win+10) |
+|Display additional properties (like image size) in folder comparison (Display Columns Dialog)| | ✔(Win7+) | | ✔(Win10+) |
 |Compare the latest clipboard content with the previous clipboard content (File → Compare Clipboard)| | ✔(Win10+) | | ✔(Win10+) |
 |Extract and compare text from images using OCR (Image → Compare Extracted Text from Images)| | ✔(Win10+) | | ✔(Win10+) |
 |Ability to compare specified URLs (http://, https://) (HandleSchemeHTTP plugin)| | ✔(Win10+) | | ✔(Win10+) |
