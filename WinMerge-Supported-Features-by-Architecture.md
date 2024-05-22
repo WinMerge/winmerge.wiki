@@ -7,3 +7,4 @@
 |Extract and compare text from images using OCR (Image → Compare Extracted Text from Images)| | ✔(Win10+) | | ✔(Win10+) |
 |Ability to compare specified URLs (http://, https://) (HandleSchemeHTTP plugin)| | ✔(Win10+) | | ✔(Win10+) |
 |Web Page Comparison Feature|  ✔(Win7+ & WebView2) | ✔(Win7+ & WebView2) | ✔(Win7+ & WebView2) | ✔(Win7+ & WebView2) |
+|Jump List support|  ✔(Win7+) | ✔(Win7+) | ✔(Win7+) | ✔(Win7+) |
