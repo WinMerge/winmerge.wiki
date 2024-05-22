@@ -5,5 +5,5 @@
 |Display additional properties (like image size) in folder comparison (Display Columns Dialog)| | ✔ | | ✔ |
 |Compare the latest clipboard content with the previous clipboard content (File → Compare Clipboard)| | ✔(Win10+) | | ✔(Win10+) |
 |Extract and compare text from images using OCR (Image → Compare Extracted Text from Images)| | ✔(Win10+) | | ✔(Win10+) |
-|Support for specifying file paths with http:// and https:// (HandleSchemeHTTP plugin)| | ✔(Win10+) | | ✔(Win10+) |
+|Ability to compare specified URLs (http://, https://) (HandleSchemeHTTP plugin)| | ✔(Win10+) | | ✔(Win10+) |
 |Web Page Comparison Feature|  ✔(Win7+ & WebView2) | ✔(Win7+ & WebView2) | ✔(Win7+ & WebView2) | ✔(Win7+ & WebView2) |
