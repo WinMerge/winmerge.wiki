@@ -5,6 +5,7 @@ WinMerge 2.16
 -------------
 
 
+ * [WinMerge 2.16.64 (2025-01-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.46)
  * [WinMerge 2.16.44 (2024-10-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.44)
  * [WinMerge 2.16.42.1 (2024-07-28)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.42.1)
  * [WinMerge 2.16.42 (2024-07-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.42)
