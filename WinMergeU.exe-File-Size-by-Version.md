@@ -1,6 +1,5 @@
 
-![x86、x64、ARM64](https://github.com/user-attachments/assets/670b6716-9a11-4c12-b9da-40fff7c73e0d)
-
+<img width="601" height="377" alt="x86、x64、ARM64" src="https://github.com/user-attachments/assets/a6b1c313-5002-459e-bc1a-80fd521c2011" />
 
 | version | date                | x86       | x64       | ARM64     | x86 compiler version                          | x64/ARM64 compiler version                    |
 | ------- | ------------------- | --------- | --------- | --------- | --------------------------------------------- | --------------------------------------------- |
