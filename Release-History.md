@@ -4,6 +4,7 @@ Release History
 WinMerge 2.16
 -------------
 
+ * [WinMerge 2.16.60.2 (2026-11-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.60.2)
  * [WinMerge 2.16.60 (2026-10-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.60)
  * [WinMerge 2.16.58.2 (2026-08-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.58.2)
  * [WinMerge 2.16.58 (2026-07-27)](https://github.com/WinMerge/winmerge/releases/tag/v2.16.58)
